@@ -1,0 +1,12 @@
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\bin\Debug\net8.0\BibliotecaPessoal.Core.deps.json
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\bin\Debug\net8.0\BibliotecaPessoal.Core.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\bin\Debug\net8.0\BibliotecaPessoal.Core.pdb
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.csproj.AssemblyReference.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.AssemblyInfoInputs.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.AssemblyInfo.cs
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.csproj.CoreCompileInputs.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\refint\BibliotecaPessoal.Core.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\BibliotecaPessoal.Core.pdb
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Core\obj\Debug\net8.0\ref\BibliotecaPessoal.Core.dll

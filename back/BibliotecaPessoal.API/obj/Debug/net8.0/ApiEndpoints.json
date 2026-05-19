@@ -1,0 +1,221 @@
+[
+  {
+    "ContainingType": "BibliotecaPessoal.API.Endpoints.BookEndpoints",
+    "Method": "GetAll",
+    "RelativePath": "api/books/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "genre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.Nullable\u00601[[BibliotecaPessoal.Core.Entities.ReadingStatus, BibliotecaPessoal.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BibliotecaPessoal.Core.DTOs.PagedResult\u00601[[BibliotecaPessoal.Core.DTOs.BookResponse, BibliotecaPessoal.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Books"
+    ],
+    "EndpointName": "GetAllBooks"
+  },
+  {
+    "ContainingType": "BibliotecaPessoal.API.Endpoints.BookEndpoints",
+    "Method": "Create",
+    "RelativePath": "api/books/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BibliotecaPessoal.Core.DTOs.BookRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BibliotecaPessoal.Core.DTOs.BookResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 422
+      }
+    ],
+    "Tags": [
+      "Books"
+    ],
+    "EndpointName": "CreateBook"
+  },
+  {
+    "ContainingType": "BibliotecaPessoal.API.Endpoints.BookEndpoints",
+    "Method": "GetById",
+    "RelativePath": "api/books/{id:guid}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BibliotecaPessoal.Core.DTOs.BookResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "Books"
+    ],
+    "EndpointName": "GetBookById"
+  },
+  {
+    "ContainingType": "BibliotecaPessoal.API.Endpoints.BookEndpoints",
+    "Method": "Update",
+    "RelativePath": "api/books/{id:guid}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BibliotecaPessoal.Core.DTOs.BookRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BibliotecaPessoal.Core.DTOs.BookResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 422
+      }
+    ],
+    "Tags": [
+      "Books"
+    ],
+    "EndpointName": "UpdateBook"
+  },
+  {
+    "ContainingType": "BibliotecaPessoal.API.Endpoints.BookEndpoints",
+    "Method": "Delete",
+    "RelativePath": "api/books/{id:guid}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "Books"
+    ],
+    "EndpointName": "DeleteBook"
+  },
+  {
+    "ContainingType": "BibliotecaPessoal.API.Endpoints.BookEndpoints",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/books/{id:guid}/status",
+    "HttpMethod": "PATCH",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "BibliotecaPessoal.Core.Entities.ReadingStatus",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 204
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 404
+      }
+    ],
+    "Tags": [
+      "Books"
+    ],
+    "EndpointName": "UpdateBookStatus"
+  }
+]

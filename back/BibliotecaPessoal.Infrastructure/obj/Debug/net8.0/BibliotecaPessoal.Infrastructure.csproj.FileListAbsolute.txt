@@ -1,0 +1,17 @@
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\bin\Debug\net8.0\BibliotecaPessoal.Infrastructure.deps.json
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\bin\Debug\net8.0\BibliotecaPessoal.Infrastructure.runtimeconfig.json
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\bin\Debug\net8.0\BibliotecaPessoal.Infrastructure.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\bin\Debug\net8.0\BibliotecaPessoal.Infrastructure.pdb
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\bin\Debug\net8.0\BibliotecaPessoal.Core.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\bin\Debug\net8.0\BibliotecaPessoal.Core.pdb
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.csproj.AssemblyReference.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.AssemblyInfoInputs.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.AssemblyInfo.cs
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\Bibliote.B3A8A3A3.Up2Date
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\refint\BibliotecaPessoal.Infrastructure.dll
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.pdb
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\BibliotecaPessoal.Infrastructure.genruntimeconfig.cache
+E:\Projetos\Projetos\SpassuTeste\back\BibliotecaPessoal.Infrastructure\obj\Debug\net8.0\ref\BibliotecaPessoal.Infrastructure.dll

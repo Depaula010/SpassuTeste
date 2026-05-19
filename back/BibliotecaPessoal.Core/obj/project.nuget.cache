@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Oq2DvP5b9WY=",
+  "success": true,
+  "projectFilePath": "E:\\Projetos\\Projetos\\SpassuTeste\\back\\BibliotecaPessoal.Core\\BibliotecaPessoal.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rafael\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
